@@ -1,0 +1,192 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #2e8b57;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background-color: #333;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-size: 17px;
+}
+
+nav a:hover {
+    color: #90ee90;
+}
+
+section {
+    background-color: white;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.hero {
+    text-align: center;
+    background-color: #dff5e5;
+}
+
+.hero h2 {
+    color: #2e8b57;
+}
+
+button {
+    background-color: #2e8b57;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #246b45;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.hero img {
+    width: 80%;
+    max-width: 700px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.hero {
+    padding: 0;
+    overflow: hidden;
+    text-align: center;
+}
+
+.hero img {
+    width: 100%;
+    max-width: none;
+    height: 350px;
+    object-fit: cover;
+    margin: 0;
+    border-radius: 0;
+}
+
+.hero-text {
+    padding: 30px;
+}
+
+.hero-text h2 {
+    font-size: 32px;
+    color: #2e8b57;
+}
+
+.hero-text p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.welcome {
+    text-align: center;
+}
+
+.welcome h2 {
+    color: #2e8b57;
+}
+
+.welcome p {
+    line-height: 1.6;
+}
+
+.features {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.features div {
+    flex: 1;
+    padding: 20px;
+    background-color: #f1f8f4;
+    border-radius: 8px;
+}
+
+.features h3 {
+    color: #2e8b57;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        padding: 10px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .hero img {
+        height: 220px;
+    }
+
+    .hero-text h2 {
+        font-size: 25px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+    .features div {
+        width: auto;
+    }
+
+    input,
+    textarea {
+        width: 90%;
+    }
+}
